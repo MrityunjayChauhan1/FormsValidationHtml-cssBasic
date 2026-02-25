@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formPage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h1 >Welcome to the Form page </h1>
+        <p>Please fill out the form below : your details .</p>
+
+        <label for="name">Enter Your Name</label><br>
+        <input type="text" id="name" name="name"><br>
+        <label for="age">Enter Your Age</label><br>
+       <input type="text" id="age" name="age" maxlength="3" inputmode="numeric" pattern="[0-9]{3}" oninput="this.value=this.value.replace(/[^0-9]/g,''); if(this.value.length > 10) this.value = this.value.substring(0, 10)"><br>
+        <label for="mobileNo">Mobile Number</label><br>
+        <input type="tel" id="mobileNo" name="mobileNo" maxlength="10" inputmode="numeric"pattern="[0-9]{10}"  oninput="this.value = this.value.replace(/[^0-9]/g, '')" placeholder="Enter 10 digit Number"><br>
+        <label for="email">Email Address</label><br>
+        <input type="email" id="email" name="email"><br>
+        <label for="password">Password</label><br>
+        <input type="password" id="password" name="password"><br>
+       <button type="submit">Submit</button>
+    </div>
+
+</body>
+</html>
